@@ -1,0 +1,5 @@
+{
+  "name": "ROBLOX Mobile Shell",
+  "description": "Web port of the imported Cgun-art/x36-indexRBX Android client shell with Source Sans Pro assets, tabbed navigation, More menu, auth cards, and account settings.",
+  "requestFramePermissions": []
+}
